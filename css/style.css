@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #666;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 1em;
+    flex: 1;
+    min-width: 200px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 3px;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.cores-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.cor-azul, .cor-verde, .cor-roxo {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.cor-azul {
+    background-color: #3498db;
+}
+
+.cor-verde {
+    background-color: #2ecc71;
+}
+
+.cor-roxo {
+    background-color: #9b59b6;
+}
+
+.cor-azul.ativa, .cor-verde.ativa, .cor-roxo.ativa {
+    border-color: #333;
+}
+
+.status-urgencia {
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.status-urgencia.urgente {
+    background-color: #ffcccc;
+    color: #cc0000;
+}
+
+.status-urgencia.nao-urgente {
+    background-color: #ffffcc;
+    color: #fafa13;
+}
+
+button {
+    background-color: #3498db;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.btn-apagar {
+    background-color: #e74c3c;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.btn-apagar:hover {
+    background-color: #c0392b;
+}
+
+.lista-urgentes, .lista-nao-urgentes {
+    margin: 30px 15px;
+}
+
+.nota {
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nota-texto {
+    flex: 1;
+    word-break: break-word;
+}
+
+.btn-remover {
+    background-color: #e74c3c;
+    padding: 8px 12px;
+    font-size: 0.9em;
+    margin-left: 10px;
+}
+
+.btn-remover:hover {
+    background-color: #c0392b;
+}
+
+.bg-amarelo {
+    background-color: #ffd93d;
+    color: #333;
+}
+
+.bg-vermelho {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+.nota-vazia {
+    text-align: center;
+    color: #999;
+    padding: 20px;
+    font-style: italic;
+}
+
+.borda-azul {
+    border: 4px solid #3498db;
+}
+
+.borda-verde {
+    border: 4px solid #2ecc71;
+}
+
+.borda-roxa {
+    border: 4px solid #9b59b6;
+}
